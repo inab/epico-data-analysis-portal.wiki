@@ -33,6 +33,7 @@ export PATH
 
 ```bash
 git clone -b v1.0.3.1 https://github.com/inab/epico-data-analysis-portal.git
+cd epico-data-analysis-portal
 ```
 
 Next step before preparing the code is the [configuration setup](Setup-Guide)
