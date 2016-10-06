@@ -35,5 +35,13 @@ export PATH
 git clone -b v1.0.3.1 https://github.com/inab/epico-data-analysis-portal.git
 cd epico-data-analysis-portal
 ```
+## Installation of additional tools
+
+We install all the development tools based on NodeJS (grunt, bower, etc…), which will be installed in ‘node_modules/.bin’ subdirectory:
+
+```bash
+npm install
+PATH="${PWD}/node_modules/.bin:${PATH}"
+```
 
 Next step before preparing the code is the [configuration setup](Setup-Guide)
