@@ -19,7 +19,7 @@ At this point, you should be inside `epico-data-analysis-portal` directory.
 * Last, we have to build the whole project with the next sentences, telling it where the configuration profile is located. It will fetch all the Javascript dependencies and generate the BLUEPRINT / EPICO Data Analysis Portal document root:
 
   ```bash
-  EPICO_DATAPORTAL_CONFIG=”${PWD}”/local-config.json
+  EPICO_DATAPORTAL_CONFIG="${PWD}"/local-config.json
   export EPICO_DATAPORTAL_CONFIG
   grunt build
   ```
