@@ -29,10 +29,10 @@ done
 export PATH
 ```
 
-## Downloading the data analysis portal code for version 1.0.3.1
+## Downloading the data analysis portal code for version 1.0.4
 
 ```bash
-git clone -b v1.0.3.1 https://github.com/inab/epico-data-analysis-portal.git
+git clone -b v1.0.4 https://github.com/inab/epico-data-analysis-portal.git
 cd epico-data-analysis-portal
 ```
 ## Installation of additional tools
