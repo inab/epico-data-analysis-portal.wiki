@@ -9,9 +9,9 @@ apt-get install build-essential g++ wget ruby2.0-dev
 update-alternatives --config ruby
 
 # Next sentences download, compile and install NodeJS
-wget https://nodejs.org/download/release/latest-v4.x/node-v4.6.0.tar.xz
-tar xf node-v4.6.0.tar.xz
-cd node-v4.6.0
+wget https://nodejs.org/download/release/v4.7.0/node-v4.7.0.tar.xz
+tar xf node-v4.7.0.tar.xz
+cd node-v4.7.0
 ./configure
 make
 make install
